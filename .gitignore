@@ -1,0 +1,17 @@
+# Ignore raw and processed data
+data/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Editor
+.vscode/
+
+# Test and build
+.pytest_cache/
+
+# Output
+figures/
+models/
