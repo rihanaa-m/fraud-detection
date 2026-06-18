@@ -5,3 +5,7 @@ seaborn
 scikit-learn
 imbalanced-learn
 PyPDF2
+xgboost
+lightgbm
+shap
+reportlab
